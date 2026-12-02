@@ -9,6 +9,7 @@ metadata:
     pipelinesascode.tekton.dev/max-keep-runs: '3'
     pipelinesascode.tekton.dev/on-cel-expression: event == "push" && target_branch == "main"
   labels:
+    appstudio.openshift.io/kanary: "true"
     appstudio.openshift.io/application: run-simple-rpm
     appstudio.openshift.io/component: run-simple-rpm
     pipelines.appstudio.openshift.io/type: build
